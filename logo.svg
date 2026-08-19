@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="60" viewBox="0 0 200 60">
+  <rect x="10" y="10" width="40" height="40" rx="5" fill="#FF9933" />
+  <rect x="15" y="15" width="30" height="10" fill="#FFFFFF" />
+  <rect x="15" y="25" width="30" height="10" fill="#FFFFFF" />
+  <rect x="15" y="35" width="30" height="10" fill="#138808" />
+  <circle cx="30" cy="30" r="5" fill="#000080" />
+  <text x="60" y="35" font-family="Arial" font-size="16" font-weight="bold" fill="#000080">PM Internship</text>
+</svg>

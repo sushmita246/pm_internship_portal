@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Guidance - PM Internship Scheme</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .pathway-section {
+            margin-bottom: 60px;
+        }
+        
+        .pathway-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid var(--light-gray);
+        }
+        
+        .pathway-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+        
+        .pathway-icon i {
+            font-size: 25px;
+            color: var(--white);
+        }
+        
+        .pathway-title h2 {
+            margin-bottom: 5px;
+            color: var(--blue);
+        }
+        
+        .pathway-cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .pathway-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            padding: 20px;
+            flex: 1;
+            min-width: 250px;
+            transition: var(--transition);
+            border-top: 4px solid transparent;
+        }
+        
+        .pathway-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .pathway-card h3 {
+            margin-bottom: 15px;
+            color: var(--dark-gray);
+            display: flex;
+            align-items: center;
+        }
+        
+        .pathway-card h3 i {
+            margin-right: 10px;
+            color: inherit;
+        }
+        
+        .pathway-card p {
+            margin-bottom: 15px;
+            color: #666;
+        }
+        
+        .pathway-card .btn {
+            margin-top: 10px;
+        }
+        
+        .data-science .pathway-icon {
+            background-color: #4285F4;
+        }
+        
+        .data-science .pathway-card {
+            border-top-color: #4285F4;
+        }
+        
+        .government .pathway-icon {
+            background-color: var(--saffron);
+        }
+        
+        .government .pathway-card {
+            border-top-color: var(--saffron);
+        }
+        
+        .business .pathway-icon {
+            background-color: var(--green);
+        }
+        
+        .business .pathway-card {
+            border-top-color: var(--green);
+        }
+        
+        .digital .pathway-icon {
+            background-color: #9C27B0;
+        }
+        
+        .digital .pathway-card {
+            border-top-color: #9C27B0;
+        }
+        
+        .page-header {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        
+        .page-header::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(to right, var(--saffron), var(--green));
+        }
+        
+        .skill-level {
+            display: flex;
+            align-items: center;
+            margin-top: 10px;
+        }
+        
+        .skill-level span {
+            font-size: 0.8rem;
+            margin-right: 10px;
+            color: #666;
+        }
+        
+        .skill-level .level {
+            display: flex;
+            gap: 3px;
+        }
+        
+        .skill-level .level div {
+            width: 15px;
+            height: 8px;
+            background-color: #ddd;
+            border-radius: 4px;
+        }
+        
+        .skill-level .level div.active {
+            background-color: var(--saffron);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.svg" alt="PM Internship Scheme Logo">
+                <span>PM Internship Scheme</span>
+            </div>
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="find-internships.html">Find Internships</a></li>
+                    <li><a href="career-guidance.html" class="active">Career Guidance</a></li>
+                    <li><a href="resume-builder.html">AI Resume Builder</a></li>
+                    <li><a href="mock-interview.html">AI Mock Interview</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <section class="page-content">
+        <div class="container">
+            <div class="page-header">
+                <h1>AI-Powered Career Guidance</h1>
+                <p>Discover personalized learning paths to enhance your skills and advance your career</p>
+            </div>
+            
+            <!-- Data Science Pathway -->
+            <div class="pathway-section data-science">
+                <div class="pathway-header">
+                    <div class="pathway-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="pathway-title">
+                        <h2>Data Science Pathway</h2>
+                        <p>Master data analysis and visualization skills for the digital economy</p>
+                    </div>
+                </div>
+                
+                <div class="pathway-cards">
+                    <div class="pathway-card">
+                        <h3><i class="fas fa-database"></i> SQL Fundamentals</h3>
+                        <p>Learn database querying and management essential for data analysis</p>
+                        <div class="skill-level">
+                            <span>Difficulty:</span>
+                            <div class="level">
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn text">Learn More</a>
+                    </div>
+                    
+                    <div class="pathway-card">
+                        <h3><i class="fab fa-python"></i> Python for Data Analysis</h3>
+                        <p>Master Python libraries like Pandas, NumPy, and Matplotlib</p>
+                        <div class="skill-level">
+                            <span>Difficulty:</span>
+                            <div class="level">
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div></div>
+                                <div></div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn text">Learn More</a>
+                    </div>
+                    
+                    <div class="pathway-card">
+                        <h3><i class="fas fa-brain"></i> Machine Learning Basics</h3>
+                        <p>Understand core ML algorithms and their applications</p>
+                        <div class="skill-level">
+                            <span>Difficulty:</span>
+                            <div class="level">
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div></div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn text">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Government Sector Pathway -->
+            <div class="pathway-section government">
+                <div class="pathway-header">
+                    <div class="pathway-icon">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <div class="pathway-title">
+                        <h2>Government Sector Pathway</h2>
+                        <p>Prepare for government exams and public service opportunities</p>
+                    </div>
+                </div>
+                
+                <div class="pathway-cards">
+                    <div class="pathway-card">
+                        <h3><i class="fas fa-book"></i> UPSC Preparation</h3>
+                        <p>Comprehensive guide to Civil Services examination preparation</p>
+                        <div class="skill-level">
+                            <span>Difficulty:</span>
+                            <div class="level">
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div class="active"></div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn text">Learn More</a>
+                    </div>
+                    
+                    <div class="pathway-card">
+                        <h3><i class="fas fa-calculator"></i> SSC & Banking Exams</h3>
+                        <p>Preparation strategies for Staff Selection and Banking exams</p>
+                        <div class="skill-level">
+                            <span>Difficulty:</span>
+                            <div class="level">
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div></div>
+                                <div></div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn text">Learn More</a>
+                    </div>
+                    
+                    <div class="pathway-card">
+                        <h3><i class="fas fa-gavel"></i> Legal Services</h3>
+                        <p>Career paths in judicial services and legal administration</p>
+                        <div class="skill-level">
+                            <span>Difficulty:</span>
+                            <div class="level">
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div></div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn text">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Business & Entrepreneurship -->
+            <div class="pathway-section business">
+                <div class="pathway-header">
+                    <div class="pathway-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="pathway-title">
+                        <h2>Business & Entrepreneurship</h2>
+                        <p>Build skills to start and grow your own business ventures</p>
+                    </div>
+                </div>
+                
+                <div class="pathway-cards">
+                    <div class="pathway-card">
+                        <h3><i class="fas fa-lightbulb"></i> Startup Fundamentals</h3>
+                        <p>Learn the basics of launching a successful startup in India</p>
+                        <div class="skill-level">
+                            <span>Difficulty:</span>
+                            <div class="level">
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn text">Learn More</a>
+                    </div>
+                    
+                    <div class="pathway-card">
+                        <h3><i class="fas fa-chart-pie"></i> Business Analytics</h3>
+                        <p>Data-driven decision making for business growth</p>
+                        <div class="skill-level">
+                            <span>Difficulty:</span>
+                            <div class="level">
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div></div>
+                                <div></div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn text">Learn More</a>
+                    </div>
+                    
+                    <div class="pathway-card">
+                        <h3><i class="fas fa-rupee-sign"></i> Financial Management</h3>
+                        <p>Essential financial skills for entrepreneurs and business leaders</p>
+                        <div class="skill-level">
+                            <span>Difficulty:</span>
+                            <div class="level">
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div></div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn text">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Digital Skills -->
+            <div class="pathway-section digital">
+                <div class="pathway-header">
+                    <div class="pathway-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="pathway-title">
+                        <h2>Digital Skills</h2>
+                        <p>Master essential digital competencies for the modern workplace</p>
+                    </div>
+                </div>
+                
+                <div class="pathway-cards">
+                    <div class="pathway-card">
+                        <h3><i class="fas fa-code"></i> Web Development</h3>
+                        <p>Learn HTML, CSS, JavaScript and modern frameworks</p>
+                        <div class="skill-level">
+                            <span>Difficulty:</span>
+                            <div class="level">
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div></div>
+                                <div></div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn text">Learn More</a>
+                    </div>
+                    
+                    <div class="pathway-card">
+                        <h3><i class="fas fa-mobile-alt"></i> Mobile App Development</h3>
+                        <p>Create apps for Android and iOS platforms</p>
+                        <div class="skill-level">
+                            <span>Difficulty:</span>
+                            <div class="level">
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div></div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn text">Learn More</a>
+                    </div>
+                    
+                    <div class="pathway-card">
+                        <h3><i class="fas fa-paint-brush"></i> Digital Design</h3>
+                        <p>Master UI/UX design principles and tools</p>
+                        <div class="skill-level">
+                            <span>Difficulty:</span>
+                            <div class="level">
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div class="active"></div>
+                                <div></div>
+                                <div></div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn text">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="tricolor-strip"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/indian-flag.svg" alt="Indian Flag">
+                    <p>Made in India for Indian Youth</p>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 PM Internship Scheme. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/recommendations.js"></script>
+</body>
+</html>

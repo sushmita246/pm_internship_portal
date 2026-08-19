@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - PM Internship Scheme</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .contact-hero {
+            background: linear-gradient(135deg, rgba(255, 153, 51, 0.1), rgba(255, 255, 255, 0.1), rgba(19, 136, 8, 0.1));
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .contact-hero h1 {
+            color: var(--blue);
+            margin-bottom: 20px;
+        }
+        
+        .contact-hero p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+        
+        .contact-content {
+            padding: 60px 0;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        
+        .contact-form {
+            background-color: var(--white);
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            padding: 30px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+        
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        .form-actions {
+            margin-top: 30px;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .info-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            padding: 25px;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+        
+        .info-icon {
+            width: 50px;
+            height: 50px;
+            background-color: var(--light-gray);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        
+        .info-icon i {
+            font-size: 1.5rem;
+            color: var(--saffron);
+        }
+        
+        .info-content h3 {
+            margin-bottom: 10px;
+            color: var(--blue);
+        }
+        
+        .info-content p,
+        .info-content a {
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        .info-content a {
+            display: block;
+            margin-bottom: 5px;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .info-content a:hover {
+            color: var(--saffron);
+        }
+        
+        .toll-free {
+            background-color: var(--light-gray);
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .toll-free-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .toll-free h2 {
+            color: var(--blue);
+            margin-bottom: 20px;
+        }
+        
+        .toll-free p {
+            margin-bottom: 30px;
+        }
+        
+        .toll-free-number {
+            display: inline-flex;
+            align-items: center;
+            background-color: var(--white);
+            padding: 15px 30px;
+            border-radius: 50px;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+        
+        .toll-free-number i {
+            font-size: 1.5rem;
+            color: var(--green);
+            margin-right: 15px;
+        }
+        
+        .toll-free-number span {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--blue);
+        }
+        
+        .official-links {
+            padding: 60px 0;
+        }
+        
+        .official-links h2 {
+            text-align: center;
+            color: var(--blue);
+            margin-bottom: 40px;
+        }
+        
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .link-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            padding: 25px;
+            text-align: center;
+            transition: var(--transition);
+        }
+        
+        .link-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .link-icon {
+            width: 60px;
+            height: 60px;
+            background-color: var(--light-gray);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+        
+        .link-icon i {
+            font-size: 1.5rem;
+            color: var(--saffron);
+        }
+        
+        .link-card h3 {
+            margin-bottom: 15px;
+            color: var(--blue);
+        }
+        
+        .link-card p {
+            margin-bottom: 20px;
+            color: #666;
+        }
+        
+        @media (max-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-info {
+                order: -1;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .contact-hero,
+            .contact-content,
+            .toll-free,
+            .official-links {
+                padding: 40px 0;
+            }
+            
+            .toll-free-number {
+                padding: 10px 20px;
+            }
+            
+            .toll-free-number span {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.svg" alt="PM Internship Scheme Logo">
+                <span>PM Internship Scheme</span>
+            </div>
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="find-internships.html">Find Internships</a></li>
+                    <li><a href="career-guidance.html">Career Guidance</a></li>
+                    <li><a href="resume-builder.html">AI Resume Builder</a></li>
+                    <li><a href="mock-interview.html">AI Mock Interview</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Have questions about the PM Internship Scheme? We're here to help! Reach out to our support team through any of the channels below.</p>
+        </div>
+    </section>
+
+    <!-- Contact Content Section -->
+    <section class="contact-content">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <h2>Send Us a Message</h2>
+                    <p>Fill out the form below and our team will get back to you as soon as possible.</p>
+                    <form id="support-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="query-type">Query Type</label>
+                            <select id="query-type" name="query-type" required>
+                                <option value="" disabled selected>Select your query type</option>
+                                <option value="application">Internship Application</option>
+                                <option value="technical">Technical Support</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="partnership">Partnership Inquiry</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" placeholder="Please describe your query in detail..." required></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn primary">Submit Message</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Our Office</h3>
+                            <p>PM Internship Scheme Headquarters<br>
+                            Ministry of Skill Development & Entrepreneurship<br>
+                            Shram Shakti Bhawan, Rafi Marg<br>
+                            New Delhi - 110001, India</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Email Us</h3>
+                            <a href="mailto:support@pminternship.gov.in">support@pminternship.gov.in</a>
+                            <a href="mailto:info@pminternship.gov.in">info@pminternship.gov.in</a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Call Us</h3>
+                            <a href="tel:+911123465000">+91 11 2346 5000</a>
+                            <p>Monday to Friday, 9:00 AM - 5:30 PM</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Social Media</h3>
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+                                <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                                <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                                <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Toll-Free Section -->
+    <section class="toll-free">
+        <div class="container">
+            <div class="toll-free-content">
+                <h2>Toll-Free Helpline</h2>
+                <p>For candidates from rural and remote areas, we offer a dedicated toll-free helpline for assistance in multiple regional languages.</p>
+                <div class="toll-free-number">
+                    <i class="fas fa-headset"></i>
+                    <span>1800-XXX-XXXX</span>
+                </div>
+                <p>Available Monday to Saturday, 8:00 AM - 8:00 PM</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Official Links Section -->
+    <section class="official-links">
+        <div class="container">
+            <h2>Official PM Internship Portal Links</h2>
+            <div class="links-grid">
+                <div class="link-card">
+                    <div class="link-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Official Website</h3>
+                    <p>Visit the official PM Internship Scheme website for comprehensive information.</p>
+                    <a href="#" class="btn secondary">Visit Website</a>
+                </div>
+                <div class="link-card">
+                    <div class="link-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Guidelines & FAQs</h3>
+                    <p>Access detailed guidelines and frequently asked questions about the scheme.</p>
+                    <a href="#" class="btn secondary">View Guidelines</a>
+                </div>
+                <div class="link-card">
+                    <div class="link-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Student Portal</h3>
+                    <p>Log in to your student account to track applications and update your profile.</p>
+                    <a href="#" class="btn secondary">Student Login</a>
+                </div>
+                <div class="link-card">
+                    <div class="link-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Employer Portal</h3>
+                    <p>For organizations looking to offer internships through the PM Scheme.</p>
+                    <a href="#" class="btn secondary">Employer Login</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="tricolor-strip"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/indian-flag.svg" alt="Indian Flag">
+                    <p>Made in India for Indian Youth</p>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 PM Internship Scheme. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/recommendations.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const supportForm = document.getElementById('support-form');
+            
+            supportForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Simple form validation
+                const name = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                const message = document.getElementById('message').value;
+                
+                if (name && email && message) {
+                    // Show success message
+                    alert('Thank you for your message! Our team will get back to you soon.');
+                    supportForm.reset();
+                } else {
+                    alert('Please fill in all required fields.');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
